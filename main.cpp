@@ -1,4 +1,5 @@
-﻿#include <iostream>
+﻿// Nu med Qt 6.12.1
+#include <iostream>
 #include <fstream>
 #include <string>
 #include <cmath>
