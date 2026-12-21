@@ -29,14 +29,10 @@ add_executable(Mininec3_object_test
     Kerneleval.cpp
     EllipticIntegral.cpp
     SourceData.cpp
-    SourceData.hpp
-    SourceData.hpp
     ExcitationInput.cpp
     ExcitationInput.hpp
     MatSolve.cpp
-    MatSolve.hpp
     Factorization.cpp
-    Factorization.hpp
     main.cpp
     buildZ.cpp
 )
