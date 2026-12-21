@@ -1,4 +1,5 @@
-﻿#include "Beta_247_315.hpp"
+﻿//#include "Beta_247_315.hpp"
+#include "ImpedanceMatrix.hpp"
 
 void buildZ(SimulationState& S)
 
