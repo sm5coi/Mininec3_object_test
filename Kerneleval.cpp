@@ -1,5 +1,6 @@
 ﻿#include "SimulationState.hpp"
-#include "EllipticIntegral.hpp"
+//#include "EllipticIntegral.hpp"
+#include "ImpedanceMatrix.hpp"
 #include <cmath>
 
 // KernelEval: translation of NEC/MININEC core routine

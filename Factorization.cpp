@@ -1,4 +1,5 @@
-﻿#include "Factorization.hpp"
+﻿//#include "Factorization.hpp"
+#include "ImpedanceMatrix.hpp"
 
 void Factorization(SimulationState& S)
 {
