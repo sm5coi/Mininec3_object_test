@@ -48,7 +48,7 @@ From KernelEval call to:
   EllipticIntegral()
 
 
-#Programstruktur
+Programstruktur
 
 - main()
   - PrintCurrent
