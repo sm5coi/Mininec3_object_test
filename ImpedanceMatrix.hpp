@@ -56,5 +56,11 @@ void KernelEval(
 
 double EllipticIntegral(double B);
 
+void Factorization(SimulationState& S);
+
+void MatSolve(SimulationState& S);
+
+void SourceData(SimulationState& S);
+
 #endif
 
