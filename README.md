@@ -55,13 +55,13 @@ Programstruktur
     - ImpedanceMatrix
       - buildZ
         - Beta_247_315
-          - Gosub102
+          - Gosub102  - Vector Potential
             - Gosub113
             - Gosub135
               - KernelEval
                 - EllipticIntegral
           - Sub_273_312
-            - Gosub87
+            - Gosub87  - Scalar Potential
               - Gosub113
               - Gosub135
                 - KernelEval
