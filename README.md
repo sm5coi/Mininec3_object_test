@@ -48,11 +48,7 @@ From KernelEval call to:
   EllipticIntegral()
 
 
-- Rad 1
-  - Rad 2
-    - Rad 3
-
-Programstruktur
+#Programstruktur
 
 - main()
   - PrintCurrent
