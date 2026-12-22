@@ -42,6 +42,7 @@ void Beta_247_315(
     double T7
     );
 
+
 void buildZ(SimulationState& S);
 
 void KernelEval(
@@ -55,6 +56,12 @@ void KernelEval(
     );
 
 double EllipticIntegral(double B);
+
+void Factorization(SimulationState& S);
+
+void MatSolve(SimulationState& S);
+
+void SourceData(SimulationState& S);
 
 #endif
 
