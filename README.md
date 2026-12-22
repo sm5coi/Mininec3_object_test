@@ -52,7 +52,18 @@ From KernelEval call to:
   - Rad 2
     - Rad 3
 
-Rad 4
+Programstruktur
+
+- main()
+  - PrintCurrent
+    - ImpedanceMatrix
+      - buildZ
+        - Beta_247_315
+          - Gosub102
+            - Gosub113
+            - Gosub135
+          - Sub_273_312
+          - 
     Rad 5
 
 slut
