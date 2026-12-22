@@ -1,7 +1,7 @@
 ﻿//#include "Beta_247_315.hpp"
 //#include "Gosub102.hpp"
 #include "ImpedanceMatrix.hpp"
-#include "Sub_273_312.hpp"
+//#include "Sub_273_312.hpp"
 #include <cmath>
 
 void Beta_247_315(

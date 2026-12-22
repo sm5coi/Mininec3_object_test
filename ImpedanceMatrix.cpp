@@ -1,7 +1,8 @@
-﻿#include "Factorization.hpp"
-#include "MatSolve.hpp"
-#include "SourceData.hpp"
-#include "buildZ.hpp"
+﻿//#include "Factorization.hpp"
+//#include "MatSolve.hpp"
+//#include "SourceData.hpp"
+//#include "buildZ.hpp"
+#include "ImpedanceMatrix.hpp"
 #include <cmath>
 #include <iostream>
 
