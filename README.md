@@ -62,9 +62,15 @@ Programstruktur
           - Gosub102
             - Gosub113
             - Gosub135
+              - KernelEval
+                - EllipticIntegral
           - Sub_273_312
-          - 
-    Rad 5
+            - Gosub87
+              - Gosub113
+              - Gosub135
+                - KernelEval
+                  - EllipticIntegral
 
-slut
+End                    
+
 
